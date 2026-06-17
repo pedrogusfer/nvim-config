@@ -8,6 +8,7 @@ return {
           cmd = { "ruby-lsp" },
         },
         rubocop = {
+          mason = false,
           cmd = { "bundle", "exec", "rubocop", "--lsp" },
         },
       },
